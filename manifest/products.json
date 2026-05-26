@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-05-26T00:00:00+07:00",
+  "repository": "Deminhlo/deminhlo-solar-product-assets",
+  "cdn_base_url": "https://raw.githubusercontent.com/Deminhlo/deminhlo-solar-product-assets/main",
+  "source_policy": {
+    "canonical": [
+      "manufacturer_product_page",
+      "manufacturer_datasheet",
+      "manufacturer_marketing_resource"
+    ],
+    "reference_only": [
+      "shopee",
+      "dhcsolar",
+      "sinshop",
+      "reseller_sites"
+    ],
+    "reject": [
+      "third_party_watermark",
+      "reseller_banner",
+      "unverified_datasheet"
+    ]
+  },
+  "variants": {
+    "original": {
+      "purpose": "archival source image from official manufacturer sources"
+    },
+    "optimized": {
+      "purpose": "display-ready fallback image for frontend and wiki",
+      "current_format": "jpg",
+      "target_formats": [
+        "webp",
+        "avif",
+        "jpg"
+      ]
+    }
+  },
+  "products": [
+    {
+      "brand": "Luxpower",
+      "model": "SNA PRO-EU 6.5K",
+      "type": "inverter",
+      "slug": "luxpower/sna-pro-eu-6-5k",
+      "status": "official_media_seeded",
+      "official_product_url": "https://luxpowertek.com/sna-pro-eu-3-6-5k/",
+      "datasheet_url": "https://luxpowertek.com/wp-content/uploads/2026/04/SNA-PRO-EU-3-6.5K-Datasheet-260410.pdf",
+      "manual_url": "https://luxpowertek.com/wp-content/uploads/2026/04/SNA-PRO-User-Manual-26.03.05.pdf",
+      "original_assets": [
+        "originals/luxpower/sna-pro-eu-6-5k/luxpower_sna_pro_eu_6_5k.webp",
+        "originals/luxpower/sna-pro-eu-6-5k/luxpower_sna_pro_eu_6_5k_side.webp",
+        "originals/luxpower/sna-pro-eu-6-5k/luxpower_sna_pro_eu_6_5k_ports.webp"
+      ],
+      "optimized_assets": [
+        "optimized/luxpower/sna-pro-eu-6-5k/luxpower_sna_pro_eu_6_5k.jpg",
+        "optimized/luxpower/sna-pro-eu-6-5k/luxpower_sna_pro_eu_6_5k_side.jpg",
+        "optimized/luxpower/sna-pro-eu-6-5k/luxpower_sna_pro_eu_6_5k_ports.jpg"
+      ],
+      "market_reference": [
+        "ctmenergy",
+        "bondk816",
+        "dhcsolar",
+        "sinshop"
+      ]
+    },
+    {
+      "brand": "Senergy",
+      "model": "SE 6KHB-D1/LV-ECO",
+      "type": "inverter",
+      "slug": "senergy/se-6khb-d1-lv-eco",
+      "status": "official_media_seeded",
+      "official_product_url": "https://www.senergytec.com/product/single-phase/se-3-3-6-5-6khb-d1-lv-eco/",
+      "datasheet_url": "https://www.senergytec.com/wp-content/uploads/2026/03/1-Phase-SE-3-3.6-5-6KHB-D1-LV-ECO.pdf",
+      "original_assets": [
+        "originals/senergy/se-6khb-d1-lv-eco/senergy_se_6khb_d1_lv_eco.png"
+      ],
+      "optimized_assets": [
+        "optimized/senergy/se-6khb-d1-lv-eco/senergy_se_6khb_d1_lv_eco.jpg"
+      ],
+      "market_reference": [
+        "ctmenergy",
+        "dhcsolar",
+        "sinshop"
+      ]
+    }
+  ]
+}
